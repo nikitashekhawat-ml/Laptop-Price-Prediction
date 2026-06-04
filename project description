@@ -1,0 +1,10 @@
+Laptop Price Prediction System
+
+Developed a Machine Learning-based web application that predicts laptop prices based on specifications such as brand, processor, RAM, storage, GPU, display size, operating system, and warranty.
+
+• Performed data cleaning and preprocessing using Pandas and NumPy.
+• Applied feature engineering and handled categorical variables.
+• Trained a Random Forest Regressor model with an R² score of approximately 81%.
+• Built an interactive web interface using Streamlit.
+• Deployed a user-friendly prediction system for real-time laptop price estimation.
+• Technologies Used: Python, Pandas, NumPy, Scikit-learn, Streamlit.
